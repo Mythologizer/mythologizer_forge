@@ -1,0 +1,17 @@
+[project]
+name = "mythologizer-forge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mythologizer-postgres",
+    "ollama>=0.5.3",
+    "pydantic>=2.11.7",
+]
+
+[project.scripts]
+mythologizer = "mythologizer_core.ui.app:main"
+
+[tool.uv.sources]
+mythologizer-postgres = { path = "../mythologizerDB", editable = true }

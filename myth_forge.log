@@ -1,0 +1,813 @@
+2025-08-30 23:34:34,755 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:34:34,755 - INFO - Starting story forging process
+2025-08-30 23:34:34,755 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:34:34,803 - INFO - Retrieved myth ID: 11362
+2025-08-30 23:34:34,803 - INFO - Found 1 mythemes to process
+2025-08-30 23:34:34,803 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:34:34,803 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-30 23:34:34,803 - INFO - Reworking mytheme: 'mentorship'
+2025-08-30 23:34:34,804 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:34:34,804 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:34:37,512 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:34:37,513 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:34:37,513 - INFO - Successfully parsed mytheme response
+2025-08-30 23:34:37,513 - INFO - Reworked mytheme 1: 'mentorship'
+2025-08-30 23:34:37,513 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:34:37,513 - INFO - Starting story generation with Ollama
+2025-08-30 23:34:37,513 - INFO - Input mythemes: 1 items
+2025-08-30 23:34:37,513 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:34:37,514 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:34:37,514 - INFO - Sending request to Ollama...
+2025-08-30 23:34:39,209 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:34:39,210 - INFO - Received response from Ollama
+2025-08-30 23:34:39,210 - INFO - Successfully parsed story response
+2025-08-30 23:34:39,210 - INFO - Story generation completed. Length: 2 characters
+2025-08-30 23:34:39,210 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:35:09,799 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:35:09,799 - INFO - Starting story forging process
+2025-08-30 23:35:09,799 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:35:09,846 - INFO - Retrieved myth ID: 11362
+2025-08-30 23:35:09,846 - INFO - Found 1 mythemes to process
+2025-08-30 23:35:09,846 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:35:09,846 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-30 23:35:09,846 - INFO - Reworking mytheme: 'mentorship'
+2025-08-30 23:35:09,846 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:35:09,847 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:35:09,848 - DEBUG - connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None
+2025-08-30 23:35:09,849 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x7b585c562ba0>
+2025-08-30 23:35:09,849 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-08-30 23:35:09,849 - DEBUG - send_request_headers.complete
+2025-08-30 23:35:09,850 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-08-30 23:35:09,850 - DEBUG - send_request_body.complete
+2025-08-30 23:35:09,850 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-08-30 23:35:11,883 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Sat, 30 Aug 2025 21:35:11 GMT'), (b'Content-Length', b'429')])
+2025-08-30 23:35:11,883 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:35:11,884 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-08-30 23:35:11,884 - DEBUG - receive_response_body.complete
+2025-08-30 23:35:11,884 - DEBUG - response_closed.started
+2025-08-30 23:35:11,884 - DEBUG - response_closed.complete
+2025-08-30 23:35:11,884 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:35:11,884 - DEBUG - Raw mytheme response content: {
+    "mytheme": "mentorship" }
+2025-08-30 23:35:11,884 - INFO - Successfully parsed mytheme response
+2025-08-30 23:35:11,884 - INFO - Reworked mytheme 1: 'mentorship'
+2025-08-30 23:35:11,884 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:35:11,884 - INFO - Starting story generation with Ollama
+2025-08-30 23:35:11,884 - INFO - Input mythemes: 1 items
+2025-08-30 23:35:11,884 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:35:11,885 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:35:11,885 - INFO - Sending request to Ollama...
+2025-08-30 23:35:11,886 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-08-30 23:35:11,886 - DEBUG - send_request_headers.complete
+2025-08-30 23:35:11,886 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-08-30 23:35:11,886 - DEBUG - send_request_body.complete
+2025-08-30 23:35:11,886 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-08-30 23:35:14,614 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Sat, 30 Aug 2025 21:35:14 GMT'), (b'Content-Length', b'464')])
+2025-08-30 23:35:14,614 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:35:14,615 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-08-30 23:35:14,615 - DEBUG - receive_response_body.complete
+2025-08-30 23:35:14,615 - DEBUG - response_closed.started
+2025-08-30 23:35:14,615 - DEBUG - response_closed.complete
+2025-08-30 23:35:14,615 - INFO - Received response from Ollama
+2025-08-30 23:35:14,615 - DEBUG - Raw response content: { "story": "{ The Wind Dancer }" }
+  			   							    	
+2025-08-30 23:35:14,615 - INFO - Successfully parsed story response
+2025-08-30 23:35:14,615 - INFO - Story generation completed. Length: 19 characters
+2025-08-30 23:35:14,615 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:35:53,508 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:35:53,508 - INFO - Starting story forging process
+2025-08-30 23:35:53,508 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:35:53,555 - INFO - Retrieved myth ID: 103
+2025-08-30 23:35:53,555 - INFO - Found 1 mythemes to process
+2025-08-30 23:35:53,556 - INFO - Culture data: [('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.'), ('Samurai', 'Warrior-poets of feudal Japan, defined by discipline and bushido, their myths orbit loyalty and the beauty of death in battle.')]
+2025-08-30 23:35:53,556 - INFO - Processing mytheme 1/1: 'liminal space' (weight: 1.00000)
+2025-08-30 23:35:53,556 - INFO - Reworking mytheme: 'liminal space'
+2025-08-30 23:35:53,556 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:35:53,556 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:35:55,481 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:35:55,482 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:35:55,482 - INFO - Successfully parsed mytheme response
+2025-08-30 23:35:55,482 - INFO - Reworked mytheme 1: 'liminal space'
+2025-08-30 23:35:55,482 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:35:55,482 - INFO - Starting story generation with Ollama
+2025-08-30 23:35:55,482 - INFO - Input mythemes: 1 items
+2025-08-30 23:35:55,482 - INFO - Culture data: [('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.'), ('Samurai', 'Warrior-poets of feudal Japan, defined by discipline and bushido, their myths orbit loyalty and the beauty of death in battle.')]
+2025-08-30 23:35:55,483 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:35:55,483 - INFO - Sending request to Ollama...
+2025-08-30 23:36:21,409 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:36:21,410 - INFO - Received response from Ollama
+2025-08-30 23:36:21,410 - INFO - Successfully parsed story response
+2025-08-30 23:36:21,410 - INFO - Story generation completed. Length: 1248 characters
+2025-08-30 23:36:21,410 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:36:39,024 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:36:39,024 - INFO - Starting story forging process
+2025-08-30 23:36:39,024 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:36:39,070 - INFO - Retrieved myth ID: 498
+2025-08-30 23:36:39,070 - INFO - Found 1 mythemes to process
+2025-08-30 23:36:39,070 - INFO - Culture data: [('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:36:39,070 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-30 23:36:39,070 - INFO - Reworking mytheme: 'mentorship'
+2025-08-30 23:36:39,070 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:36:39,071 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:36:41,876 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:36:41,876 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:36:41,877 - INFO - Successfully parsed mytheme response
+2025-08-30 23:36:41,877 - INFO - Reworked mytheme 1: 'mentorship'
+2025-08-30 23:36:41,877 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:36:41,877 - INFO - Starting story generation with Ollama
+2025-08-30 23:36:41,877 - INFO - Input mythemes: 1 items
+2025-08-30 23:36:41,877 - INFO - Culture data: [('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:36:41,877 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:36:41,877 - INFO - Sending request to Ollama...
+2025-08-30 23:37:02,812 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:37:02,812 - INFO - Received response from Ollama
+2025-08-30 23:37:02,812 - INFO - Successfully parsed story response
+2025-08-30 23:37:02,812 - INFO - Story generation completed. Length: 941 characters
+2025-08-30 23:37:02,812 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:39:06,282 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:39:06,282 - INFO - Starting story forging process
+2025-08-30 23:39:06,282 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:39:06,329 - INFO - Retrieved myth ID: 410
+2025-08-30 23:39:06,329 - INFO - Found 1 mythemes to process
+2025-08-30 23:39:06,329 - INFO - Culture data: [('Startup Bros', 'Driven by hustle culture and venture capital dreams, they worship disruption, pitch decks, and the myth of the unicorn company.'), ('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.')]
+2025-08-30 23:39:06,329 - INFO - Processing mytheme 1/1: 'quarrel' (weight: 1.00000)
+2025-08-30 23:39:06,329 - INFO - Reworking mytheme: 'quarrel'
+2025-08-30 23:39:06,329 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:39:06,330 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:39:08,234 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:39:08,235 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:39:08,235 - INFO - Successfully parsed mytheme response
+2025-08-30 23:39:08,235 - INFO - Reworked mytheme 1: 'quarrel'
+2025-08-30 23:39:08,235 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:39:08,235 - INFO - Starting story generation with Ollama
+2025-08-30 23:39:08,235 - INFO - Input mythemes: 1 items
+2025-08-30 23:39:08,235 - INFO - Culture data: [('Startup Bros', 'Driven by hustle culture and venture capital dreams, they worship disruption, pitch decks, and the myth of the unicorn company.'), ('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.')]
+2025-08-30 23:39:08,236 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:39:08,236 - INFO - Sending request to Ollama...
+2025-08-30 23:39:22,770 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:39:22,771 - INFO - Received response from Ollama
+2025-08-30 23:39:22,771 - INFO - Successfully parsed story response
+2025-08-30 23:39:22,771 - INFO - Story generation completed. Length: 632 characters
+2025-08-30 23:39:22,771 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:40:40,126 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:40:40,126 - INFO - Starting story forging process
+2025-08-30 23:40:40,126 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:40:40,172 - INFO - Retrieved myth ID: 11362
+2025-08-30 23:40:40,172 - INFO - Found 1 mythemes to process
+2025-08-30 23:40:40,172 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:40:40,172 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-30 23:40:40,172 - INFO - Reworking mytheme: 'mentorship'
+2025-08-30 23:40:40,173 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:40:40,173 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:40:42,650 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:40:42,650 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:40:42,650 - INFO - Successfully parsed mytheme response
+2025-08-30 23:40:42,650 - INFO - Reworked mytheme 1: 'mentorship'
+2025-08-30 23:40:42,650 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:40:42,650 - INFO - Starting story generation with Ollama
+2025-08-30 23:40:42,650 - INFO - Input mythemes: 1 items
+2025-08-30 23:40:42,650 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-30 23:40:42,651 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:40:42,651 - INFO - Sending request to Ollama...
+2025-08-30 23:41:11,814 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:41:11,815 - INFO - Received response from Ollama
+2025-08-30 23:41:11,815 - INFO - Successfully parsed story response
+2025-08-30 23:41:11,815 - INFO - Story generation completed. Length: 1336 characters
+2025-08-30 23:41:11,815 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:42:20,253 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:42:20,254 - INFO - Starting story forging process
+2025-08-30 23:42:20,254 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:42:20,301 - INFO - Retrieved myth ID: 11372
+2025-08-30 23:42:20,301 - INFO - Found 1 mythemes to process
+2025-08-30 23:42:20,301 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-30 23:42:20,301 - INFO - Processing mytheme 1/1: 'redemption' (weight: 1.00000)
+2025-08-30 23:42:20,301 - INFO - Reworking mytheme: 'redemption'
+2025-08-30 23:42:20,301 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:42:20,301 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:42:22,869 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:42:22,869 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:42:22,869 - INFO - Successfully parsed mytheme response
+2025-08-30 23:42:22,869 - INFO - Reworked mytheme 1: 'redemption'
+2025-08-30 23:42:22,870 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:42:22,870 - INFO - Starting story generation with Ollama
+2025-08-30 23:42:22,870 - INFO - Input mythemes: 1 items
+2025-08-30 23:42:22,870 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-30 23:42:22,870 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:42:22,870 - INFO - Sending request to Ollama...
+2025-08-30 23:42:33,149 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:42:33,149 - INFO - Received response from Ollama
+2025-08-30 23:42:33,149 - INFO - Successfully parsed story response
+2025-08-30 23:42:33,149 - INFO - Story generation completed. Length: 414 characters
+2025-08-30 23:42:33,149 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-30 23:43:10,077 - INFO - === Starting Myth Forge Application ===
+2025-08-30 23:43:10,078 - INFO - Starting story forging process
+2025-08-30 23:43:10,078 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-30 23:43:10,124 - INFO - Retrieved myth ID: 43
+2025-08-30 23:43:10,125 - INFO - Found 1 mythemes to process
+2025-08-30 23:43:10,125 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-30 23:43:10,125 - INFO - Processing mytheme 1/1: 'separate and conquer' (weight: 1.00000)
+2025-08-30 23:43:10,125 - INFO - Reworking mytheme: 'separate and conquer'
+2025-08-30 23:43:10,125 - INFO - Found 5 closest mytheme samples
+2025-08-30 23:43:10,125 - INFO - Sending mytheme rework request to Ollama...
+2025-08-30 23:43:13,244 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:43:13,244 - INFO - Received mytheme rework response from Ollama
+2025-08-30 23:43:13,244 - INFO - Successfully parsed mytheme response
+2025-08-30 23:43:13,244 - INFO - Reworked mytheme 1: 'separate and conquer'
+2025-08-30 23:43:13,244 - INFO - All mythemes processed. Generating final story...
+2025-08-30 23:43:13,244 - INFO - Starting story generation with Ollama
+2025-08-30 23:43:13,244 - INFO - Input mythemes: 1 items
+2025-08-30 23:43:13,244 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-30 23:43:13,245 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-30 23:43:13,245 - INFO - Sending request to Ollama...
+2025-08-30 23:43:28,906 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-30 23:43:28,907 - INFO - Received response from Ollama
+2025-08-30 23:43:28,907 - INFO - Successfully parsed story response
+2025-08-30 23:43:28,907 - INFO - Story generation completed. Length: 693 characters
+2025-08-30 23:43:28,907 - INFO - === Myth Forge Application Completed Successfully ===
+2025-08-31 00:01:28,675 - INFO - Starting story forging process
+2025-08-31 00:01:28,675 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:01:28,721 - INFO - Retrieved myth ID: 103
+2025-08-31 00:01:28,721 - INFO - Found 1 mythemes to process
+2025-08-31 00:01:28,721 - INFO - Culture data: [('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.'), ('Samurai', 'Warrior-poets of feudal Japan, defined by discipline and bushido, their myths orbit loyalty and the beauty of death in battle.')]
+2025-08-31 00:01:28,721 - INFO - Processing mytheme 1/1: 'liminal space' (weight: 1.00000)
+2025-08-31 00:01:28,721 - INFO - Reworking mytheme: 'liminal space'
+2025-08-31 00:01:28,721 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:01:28,722 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:01:39,645 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:01:39,646 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:01:39,646 - INFO - Successfully parsed mytheme response
+2025-08-31 00:01:39,646 - INFO - Reworked mytheme 1: 'liminal space is a transitional phase or state, neither fully part of the past nor the future, where an individual or group can undergo significant change, transformation, or growth. This liminal space may be characterized by uncertainty, ambiguity, or chaos, and can serve as a catalyst for personal growth, self-discovery, and renewal.'
+2025-08-31 00:01:39,646 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:01:39,646 - INFO - Starting story generation with Ollama
+2025-08-31 00:01:39,646 - INFO - Input mythemes: 1 items
+2025-08-31 00:01:39,646 - INFO - Culture data: [('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.'), ('Samurai', 'Warrior-poets of feudal Japan, defined by discipline and bushido, their myths orbit loyalty and the beauty of death in battle.')]
+2025-08-31 00:01:39,647 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:01:39,647 - INFO - Sending request to Ollama...
+2025-08-31 00:02:02,504 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:02:02,504 - INFO - Received response from Ollama
+2025-08-31 00:02:02,505 - INFO - Successfully parsed story response
+2025-08-31 00:02:02,505 - INFO - Story generation completed. Length: 1065 characters
+2025-08-31 00:02:02,505 - INFO - Posting forged story to database
+2025-08-31 00:04:33,820 - INFO - Starting story forging process
+2025-08-31 00:04:33,820 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:04:33,867 - INFO - Retrieved myth ID: 94
+2025-08-31 00:04:33,867 - INFO - Found 1 mythemes to process
+2025-08-31 00:04:33,867 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:04:33,867 - INFO - Processing mytheme 1/1: 'supernatural aid' (weight: 1.00000)
+2025-08-31 00:04:33,867 - INFO - Reworking mytheme: 'supernatural aid'
+2025-08-31 00:04:33,867 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:04:33,868 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:04:41,829 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:04:41,829 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:04:41,829 - INFO - Successfully parsed mytheme response
+2025-08-31 00:04:41,829 - INFO - Reworked mytheme 1: 'supernatural aid with a twist, perhaps it can be earned rather than given or perhaps its power is tied to the strength of those who receive it. Alternatively, this supernatural aid may not always provide what was expected but instead teaches a valuable lesson or skill that must be used to achieve a greater goal.'
+2025-08-31 00:04:41,829 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:04:41,829 - INFO - Starting story generation with Ollama
+2025-08-31 00:04:41,829 - INFO - Input mythemes: 1 items
+2025-08-31 00:04:41,829 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:04:41,830 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:04:41,830 - INFO - Sending request to Ollama...
+2025-08-31 00:05:09,978 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:05:09,978 - INFO - Received response from Ollama
+2025-08-31 00:05:09,978 - INFO - Successfully parsed story response
+2025-08-31 00:05:09,978 - INFO - Story generation completed. Length: 1275 characters
+2025-08-31 00:05:09,979 - INFO - Posting forged story to database
+2025-08-31 00:05:09,996 - INFO - Forged story posted to database
+2025-08-31 00:05:43,386 - INFO - Starting story forging process
+2025-08-31 00:05:43,386 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:05:43,433 - INFO - Retrieved myth ID: 130
+2025-08-31 00:05:43,433 - INFO - Found 1 mythemes to process
+2025-08-31 00:05:43,433 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:05:43,433 - INFO - Processing mytheme 1/1: 'temptation and temptress' (weight: 1.00000)
+2025-08-31 00:05:43,433 - INFO - Reworking mytheme: 'temptation and temptress'
+2025-08-31 00:05:43,433 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:05:43,433 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:05:45,547 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:05:45,548 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:05:45,548 - INFO - Successfully parsed mytheme response
+2025-08-31 00:05:45,548 - INFO - Reworked mytheme 1: 'temptation and temptress'
+2025-08-31 00:05:45,548 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:05:45,548 - INFO - Starting story generation with Ollama
+2025-08-31 00:05:45,548 - INFO - Input mythemes: 1 items
+2025-08-31 00:05:45,548 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:05:45,549 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:05:45,549 - INFO - Sending request to Ollama...
+2025-08-31 00:06:00,716 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:06:00,716 - INFO - Received response from Ollama
+2025-08-31 00:06:00,716 - INFO - Successfully parsed story response
+2025-08-31 00:06:00,716 - INFO - Story generation completed. Length: 664 characters
+2025-08-31 00:06:00,716 - INFO - Posting forged story to database
+2025-08-31 00:06:00,731 - INFO - Forged story posted to database
+2025-08-31 00:06:10,731 - INFO - Starting story forging process
+2025-08-31 00:06:10,731 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:06:10,775 - INFO - Retrieved myth ID: 223
+2025-08-31 00:06:10,775 - INFO - Found 1 mythemes to process
+2025-08-31 00:06:10,775 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:06:10,775 - INFO - Processing mytheme 1/1: 'seasonal cycle' (weight: 1.00000)
+2025-08-31 00:06:10,775 - INFO - Reworking mytheme: 'seasonal cycle'
+2025-08-31 00:06:10,775 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:06:10,775 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:06:13,653 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:06:13,653 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:06:13,653 - INFO - Successfully parsed mytheme response
+2025-08-31 00:06:13,653 - INFO - Reworked mytheme 1: 'seasonal cycle'
+2025-08-31 00:06:13,653 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:06:13,653 - INFO - Starting story generation with Ollama
+2025-08-31 00:06:13,653 - INFO - Input mythemes: 1 items
+2025-08-31 00:06:13,653 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:06:13,654 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:06:13,654 - INFO - Sending request to Ollama...
+2025-08-31 00:06:30,503 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:06:30,503 - INFO - Received response from Ollama
+2025-08-31 00:06:30,503 - INFO - Successfully parsed story response
+2025-08-31 00:06:30,503 - INFO - Story generation completed. Length: 758 characters
+2025-08-31 00:06:30,503 - INFO - Posting forged story to database
+2025-08-31 00:06:30,518 - INFO - Forged story posted to database
+2025-08-31 00:06:40,518 - INFO - Starting story forging process
+2025-08-31 00:06:40,518 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:06:40,562 - INFO - Retrieved myth ID: 11367
+2025-08-31 00:06:40,562 - INFO - Found 1 mythemes to process
+2025-08-31 00:06:40,562 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:06:40,562 - INFO - Processing mytheme 1/1: 'transformation' (weight: 1.00000)
+2025-08-31 00:06:40,562 - INFO - Reworking mytheme: 'transformation'
+2025-08-31 00:06:40,562 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:06:40,563 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:06:43,142 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:06:43,142 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:06:43,142 - INFO - Successfully parsed mytheme response
+2025-08-31 00:06:43,142 - INFO - Reworked mytheme 1: 'transformation'
+2025-08-31 00:06:43,142 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:06:43,142 - INFO - Starting story generation with Ollama
+2025-08-31 00:06:43,142 - INFO - Input mythemes: 1 items
+2025-08-31 00:06:43,142 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:06:43,143 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:06:43,143 - INFO - Sending request to Ollama...
+2025-08-31 00:06:58,416 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:06:58,416 - INFO - Received response from Ollama
+2025-08-31 00:06:58,416 - INFO - Successfully parsed story response
+2025-08-31 00:06:58,416 - INFO - Story generation completed. Length: 650 characters
+2025-08-31 00:06:58,416 - INFO - Posting forged story to database
+2025-08-31 00:06:58,430 - INFO - Forged story posted to database
+2025-08-31 00:07:08,431 - INFO - Starting story forging process
+2025-08-31 00:07:08,431 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:07:08,473 - INFO - Retrieved myth ID: 11367
+2025-08-31 00:07:08,473 - INFO - Found 1 mythemes to process
+2025-08-31 00:07:08,473 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:07:08,474 - INFO - Processing mytheme 1/1: 'transformation' (weight: 1.00000)
+2025-08-31 00:07:08,474 - INFO - Reworking mytheme: 'transformation'
+2025-08-31 00:07:08,474 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:07:08,474 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:07:10,353 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:07:10,353 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:07:10,353 - INFO - Successfully parsed mytheme response
+2025-08-31 00:07:10,353 - INFO - Reworked mytheme 1: 'transformation'
+2025-08-31 00:07:10,353 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:07:10,353 - INFO - Starting story generation with Ollama
+2025-08-31 00:07:10,353 - INFO - Input mythemes: 1 items
+2025-08-31 00:07:10,353 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:07:10,354 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:07:10,354 - INFO - Sending request to Ollama...
+2025-08-31 00:07:31,355 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:07:31,355 - INFO - Received response from Ollama
+2025-08-31 00:07:31,355 - INFO - Successfully parsed story response
+2025-08-31 00:07:31,356 - INFO - Story generation completed. Length: 936 characters
+2025-08-31 00:07:31,356 - INFO - Posting forged story to database
+2025-08-31 00:07:31,370 - INFO - Forged story posted to database
+2025-08-31 00:07:41,370 - INFO - Starting story forging process
+2025-08-31 00:07:41,370 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:07:41,413 - INFO - Retrieved myth ID: 20
+2025-08-31 00:07:41,414 - INFO - Found 1 mythemes to process
+2025-08-31 00:07:41,414 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:07:41,414 - INFO - Processing mytheme 1/1: 'transformation' (weight: 1.00000)
+2025-08-31 00:07:41,414 - INFO - Reworking mytheme: 'transformation'
+2025-08-31 00:07:41,414 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:07:41,414 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:07:43,212 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:07:43,212 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:07:43,212 - INFO - Successfully parsed mytheme response
+2025-08-31 00:07:43,213 - INFO - Reworked mytheme 1: 'transformation'
+2025-08-31 00:07:43,213 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:07:43,213 - INFO - Starting story generation with Ollama
+2025-08-31 00:07:43,213 - INFO - Input mythemes: 1 items
+2025-08-31 00:07:43,213 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:07:43,213 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:07:43,213 - INFO - Sending request to Ollama...
+2025-08-31 00:09:52,697 - INFO - Starting story forging process
+2025-08-31 00:09:52,697 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:09:52,744 - INFO - Retrieved myth ID: 202
+2025-08-31 00:09:52,745 - INFO - Found 1 mythemes to process
+2025-08-31 00:09:52,745 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:09:52,745 - INFO - Processing mytheme 1/1: 'hiding and concealment' (weight: 1.00000)
+2025-08-31 00:09:52,745 - INFO - Reworking mytheme: 'hiding and concealment'
+2025-08-31 00:09:52,745 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:09:52,745 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:09:54,822 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:09:54,822 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:09:54,822 - INFO - Successfully parsed mytheme response
+2025-08-31 00:09:54,822 - INFO - Reworked mytheme 1: 'hiding and concealment'
+2025-08-31 00:09:54,822 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:09:54,823 - INFO - Starting story generation with Ollama
+2025-08-31 00:09:54,823 - INFO - Input mythemes: 1 items
+2025-08-31 00:09:54,823 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:09:54,824 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:09:54,824 - INFO - Sending request to Ollama...
+2025-08-31 00:10:07,709 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:10:07,710 - INFO - Received response from Ollama
+2025-08-31 00:10:07,710 - INFO - Successfully parsed story response
+2025-08-31 00:10:07,710 - INFO - Story generation completed. Length: 539 characters
+2025-08-31 00:10:07,710 - INFO - Posting forged story to database
+2025-08-31 00:10:07,724 - INFO - Forged story posted to database
+2025-08-31 00:10:17,725 - INFO - Starting story forging process
+2025-08-31 00:10:17,725 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:10:17,767 - INFO - Retrieved myth ID: 11362
+2025-08-31 00:10:17,767 - INFO - Found 1 mythemes to process
+2025-08-31 00:10:17,767 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:10:17,767 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-31 00:10:17,767 - INFO - Reworking mytheme: 'mentorship'
+2025-08-31 00:10:17,767 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:10:17,768 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:10:23,060 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:10:23,061 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:10:23,061 - INFO - Successfully parsed mytheme response
+2025-08-31 00:10:23,061 - INFO - Reworked mytheme 1: 'mentorship (reworked meaning): guidance in navigating life's challenges, often through a trusted relationship or expertise, and leading to personal growth and empowerment.'
+2025-08-31 00:10:23,061 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:10:23,061 - INFO - Starting story generation with Ollama
+2025-08-31 00:10:23,061 - INFO - Input mythemes: 1 items
+2025-08-31 00:10:23,061 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:10:23,061 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:10:23,061 - INFO - Sending request to Ollama...
+2025-08-31 00:10:44,801 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:10:44,802 - INFO - Received response from Ollama
+2025-08-31 00:10:44,802 - INFO - Successfully parsed story response
+2025-08-31 00:10:44,802 - INFO - Story generation completed. Length: 946 characters
+2025-08-31 00:10:44,802 - INFO - Posting forged story to database
+2025-08-31 00:10:44,816 - INFO - Forged story posted to database
+2025-08-31 00:10:54,816 - INFO - Starting story forging process
+2025-08-31 00:10:54,817 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:10:54,860 - INFO - Retrieved myth ID: 11362
+2025-08-31 00:10:54,860 - INFO - Found 1 mythemes to process
+2025-08-31 00:10:54,860 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:10:54,860 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-31 00:10:54,860 - INFO - Reworking mytheme: 'mentorship'
+2025-08-31 00:10:54,860 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:10:54,861 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:10:57,051 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:10:57,052 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:10:57,052 - INFO - Successfully parsed mytheme response
+2025-08-31 00:10:57,052 - INFO - Reworked mytheme 1: 'mentorship, 0.00000'
+2025-08-31 00:10:57,052 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:10:57,052 - INFO - Starting story generation with Ollama
+2025-08-31 00:10:57,052 - INFO - Input mythemes: 1 items
+2025-08-31 00:10:57,052 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:10:57,053 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:10:57,053 - INFO - Sending request to Ollama...
+2025-08-31 00:11:23,865 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:11:23,865 - INFO - Received response from Ollama
+2025-08-31 00:11:23,866 - INFO - Successfully parsed story response
+2025-08-31 00:11:23,866 - INFO - Story generation completed. Length: 1197 characters
+2025-08-31 00:11:23,866 - INFO - Posting forged story to database
+2025-08-31 00:11:23,879 - INFO - Forged story posted to database
+2025-08-31 00:11:33,880 - INFO - Starting story forging process
+2025-08-31 00:11:33,880 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:11:33,922 - INFO - Retrieved myth ID: 11367
+2025-08-31 00:11:33,922 - INFO - Found 1 mythemes to process
+2025-08-31 00:11:33,922 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:11:33,922 - INFO - Processing mytheme 1/1: 'transformation' (weight: 1.00000)
+2025-08-31 00:11:33,922 - INFO - Reworking mytheme: 'transformation'
+2025-08-31 00:11:33,922 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:11:33,923 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:11:35,616 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:11:35,617 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:11:35,617 - INFO - Successfully parsed mytheme response
+2025-08-31 00:11:35,617 - INFO - Reworked mytheme 1: 'transformation'
+2025-08-31 00:11:35,617 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:11:35,617 - INFO - Starting story generation with Ollama
+2025-08-31 00:11:35,617 - INFO - Input mythemes: 1 items
+2025-08-31 00:11:35,617 - INFO - Culture data: [('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:11:35,618 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:11:35,618 - INFO - Sending request to Ollama...
+2025-08-31 00:11:53,015 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:11:53,015 - INFO - Received response from Ollama
+2025-08-31 00:11:53,015 - INFO - Successfully parsed story response
+2025-08-31 00:11:53,015 - INFO - Story generation completed. Length: 789 characters
+2025-08-31 00:11:53,015 - INFO - Posting forged story to database
+2025-08-31 00:11:53,029 - INFO - Forged story posted to database
+2025-08-31 00:12:03,030 - INFO - Starting story forging process
+2025-08-31 00:12:03,030 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:12:03,072 - INFO - Retrieved myth ID: 497
+2025-08-31 00:12:03,072 - INFO - Found 1 mythemes to process
+2025-08-31 00:12:03,072 - INFO - Culture data: [('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:12:03,072 - INFO - Processing mytheme 1/1: 'redemption' (weight: 1.00000)
+2025-08-31 00:12:03,072 - INFO - Reworking mytheme: 'redemption'
+2025-08-31 00:12:03,073 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:12:03,073 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:12:05,987 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:12:05,987 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:12:05,987 - INFO - Successfully parsed mytheme response
+2025-08-31 00:12:05,988 - INFO - Reworked mytheme 1: 'redemption'
+2025-08-31 00:12:05,988 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:12:05,988 - INFO - Starting story generation with Ollama
+2025-08-31 00:12:05,988 - INFO - Input mythemes: 1 items
+2025-08-31 00:12:05,988 - INFO - Culture data: [('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:12:05,988 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:12:05,988 - INFO - Sending request to Ollama...
+2025-08-31 00:12:25,671 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:12:25,671 - INFO - Received response from Ollama
+2025-08-31 00:12:25,671 - INFO - Successfully parsed story response
+2025-08-31 00:12:25,671 - INFO - Story generation completed. Length: 805 characters
+2025-08-31 00:12:25,671 - INFO - Posting forged story to database
+2025-08-31 00:12:25,685 - INFO - Forged story posted to database
+2025-08-31 00:12:35,686 - INFO - Starting story forging process
+2025-08-31 00:12:35,686 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:12:35,732 - INFO - Retrieved myth ID: 11362
+2025-08-31 00:12:35,732 - INFO - Found 1 mythemes to process
+2025-08-31 00:12:35,732 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:12:35,732 - INFO - Processing mytheme 1/1: 'mentorship' (weight: 1.00000)
+2025-08-31 00:12:35,732 - INFO - Reworking mytheme: 'mentorship'
+2025-08-31 00:12:35,732 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:12:35,733 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:12:37,821 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:12:37,821 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:12:37,822 - INFO - Successfully parsed mytheme response
+2025-08-31 00:12:37,822 - INFO - Reworked mytheme 1: 'mentorship'
+2025-08-31 00:12:37,822 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:12:37,822 - INFO - Starting story generation with Ollama
+2025-08-31 00:12:37,822 - INFO - Input mythemes: 1 items
+2025-08-31 00:12:37,822 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:12:37,822 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:12:37,822 - INFO - Sending request to Ollama...
+2025-08-31 00:12:51,332 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:12:51,332 - INFO - Received response from Ollama
+2025-08-31 00:12:51,332 - INFO - Successfully parsed story response
+2025-08-31 00:12:51,332 - INFO - Story generation completed. Length: 534 characters
+2025-08-31 00:12:51,332 - INFO - Posting forged story to database
+2025-08-31 00:12:51,346 - INFO - Forged story posted to database
+2025-08-31 00:13:01,346 - INFO - Starting story forging process
+2025-08-31 00:13:01,346 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:13:01,388 - INFO - Retrieved myth ID: 261
+2025-08-31 00:13:01,388 - INFO - Found 1 mythemes to process
+2025-08-31 00:13:01,388 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:13:01,388 - INFO - Processing mytheme 1/1: 'temptation of power' (weight: 1.00000)
+2025-08-31 00:13:01,389 - INFO - Reworking mytheme: 'temptation of power'
+2025-08-31 00:13:01,389 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:13:01,389 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:13:03,657 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:13:03,658 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:13:03,658 - INFO - Successfully parsed mytheme response
+2025-08-31 00:13:03,658 - INFO - Reworked mytheme 1: 'temptation of power'
+2025-08-31 00:13:03,658 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:13:03,658 - INFO - Starting story generation with Ollama
+2025-08-31 00:13:03,659 - INFO - Input mythemes: 1 items
+2025-08-31 00:13:03,659 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:13:03,659 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:13:03,659 - INFO - Sending request to Ollama...
+2025-08-31 00:13:24,878 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:13:24,878 - INFO - Received response from Ollama
+2025-08-31 00:13:24,878 - INFO - Successfully parsed story response
+2025-08-31 00:13:24,878 - INFO - Story generation completed. Length: 876 characters
+2025-08-31 00:13:24,878 - INFO - Posting forged story to database
+2025-08-31 00:13:24,892 - INFO - Forged story posted to database
+2025-08-31 00:13:34,892 - INFO - Starting story forging process
+2025-08-31 00:13:34,892 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:13:34,937 - INFO - Retrieved myth ID: 261
+2025-08-31 00:13:34,937 - INFO - Found 1 mythemes to process
+2025-08-31 00:13:34,937 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:13:34,937 - INFO - Processing mytheme 1/1: 'temptation of power' (weight: 1.00000)
+2025-08-31 00:13:34,937 - INFO - Reworking mytheme: 'temptation of power'
+2025-08-31 00:13:34,937 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:13:34,938 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:13:37,058 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:13:37,059 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:13:37,059 - INFO - Successfully parsed mytheme response
+2025-08-31 00:13:37,059 - INFO - Reworked mytheme 1: 'temptation of power'
+2025-08-31 00:13:37,059 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:13:37,059 - INFO - Starting story generation with Ollama
+2025-08-31 00:13:37,059 - INFO - Input mythemes: 1 items
+2025-08-31 00:13:37,059 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:13:37,059 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:13:37,059 - INFO - Sending request to Ollama...
+2025-08-31 00:13:58,018 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:13:58,018 - INFO - Received response from Ollama
+2025-08-31 00:13:58,018 - INFO - Successfully parsed story response
+2025-08-31 00:13:58,018 - INFO - Story generation completed. Length: 888 characters
+2025-08-31 00:13:58,018 - INFO - Posting forged story to database
+2025-08-31 00:13:58,032 - INFO - Forged story posted to database
+2025-08-31 00:14:08,032 - INFO - Starting story forging process
+2025-08-31 00:14:08,032 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:14:08,076 - INFO - Retrieved myth ID: 20
+2025-08-31 00:14:08,076 - INFO - Found 1 mythemes to process
+2025-08-31 00:14:08,076 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:14:08,076 - INFO - Processing mytheme 1/1: 'transformation' (weight: 1.00000)
+2025-08-31 00:14:08,076 - INFO - Reworking mytheme: 'transformation'
+2025-08-31 00:14:08,076 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:14:08,077 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:14:10,222 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:14:10,223 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:14:10,223 - INFO - Successfully parsed mytheme response
+2025-08-31 00:14:10,223 - INFO - Reworked mytheme 1: 'transformation'
+2025-08-31 00:14:10,223 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:14:10,223 - INFO - Starting story generation with Ollama
+2025-08-31 00:14:10,223 - INFO - Input mythemes: 1 items
+2025-08-31 00:14:10,223 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:14:10,223 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:14:10,223 - INFO - Sending request to Ollama...
+2025-08-31 00:14:40,248 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:14:40,248 - INFO - Received response from Ollama
+2025-08-31 00:14:40,248 - INFO - Successfully parsed story response
+2025-08-31 00:14:40,248 - INFO - Story generation completed. Length: 1282 characters
+2025-08-31 00:14:40,248 - INFO - Posting forged story to database
+2025-08-31 00:14:40,262 - INFO - Forged story posted to database
+2025-08-31 00:14:50,262 - INFO - Starting story forging process
+2025-08-31 00:14:50,262 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:14:50,304 - INFO - Retrieved myth ID: 202
+2025-08-31 00:14:50,305 - INFO - Found 1 mythemes to process
+2025-08-31 00:14:50,305 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:14:50,305 - INFO - Processing mytheme 1/1: 'hiding and concealment' (weight: 1.00000)
+2025-08-31 00:14:50,305 - INFO - Reworking mytheme: 'hiding and concealment'
+2025-08-31 00:14:50,305 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:14:50,305 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:14:53,064 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:14:53,065 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:14:53,065 - INFO - Successfully parsed mytheme response
+2025-08-31 00:14:53,065 - INFO - Reworked mytheme 1: 'hiding and concealment'
+2025-08-31 00:14:53,065 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:14:53,065 - INFO - Starting story generation with Ollama
+2025-08-31 00:14:53,065 - INFO - Input mythemes: 1 items
+2025-08-31 00:14:53,065 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:14:53,069 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:14:53,069 - INFO - Sending request to Ollama...
+2025-08-31 00:15:06,374 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:15:06,375 - INFO - Received response from Ollama
+2025-08-31 00:15:06,375 - INFO - Successfully parsed story response
+2025-08-31 00:15:06,375 - INFO - Story generation completed. Length: 598 characters
+2025-08-31 00:15:06,375 - INFO - Posting forged story to database
+2025-08-31 00:15:06,389 - INFO - Forged story posted to database
+2025-08-31 00:15:16,389 - INFO - Starting story forging process
+2025-08-31 00:15:16,389 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:15:16,432 - INFO - Retrieved myth ID: 11639
+2025-08-31 00:15:16,432 - INFO - Found 1 mythemes to process
+2025-08-31 00:15:16,432 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:15:16,432 - INFO - Processing mytheme 1/1: 'redemption' (weight: 1.00000)
+2025-08-31 00:15:16,432 - INFO - Reworking mytheme: 'redemption'
+2025-08-31 00:15:16,432 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:15:16,433 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:15:19,026 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:15:19,026 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:15:19,026 - INFO - Successfully parsed mytheme response
+2025-08-31 00:15:19,026 - INFO - Reworked mytheme 1: 'redemption'
+2025-08-31 00:15:19,026 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:15:19,026 - INFO - Starting story generation with Ollama
+2025-08-31 00:15:19,026 - INFO - Input mythemes: 1 items
+2025-08-31 00:15:19,026 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:15:19,027 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:15:19,027 - INFO - Sending request to Ollama...
+2025-08-31 00:15:54,466 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:15:54,466 - INFO - Received response from Ollama
+2025-08-31 00:15:54,466 - INFO - Successfully parsed story response
+2025-08-31 00:15:54,466 - INFO - Story generation completed. Length: 1681 characters
+2025-08-31 00:15:54,466 - INFO - Posting forged story to database
+2025-08-31 00:15:54,481 - INFO - Forged story posted to database
+2025-08-31 00:16:04,481 - INFO - Starting story forging process
+2025-08-31 00:16:04,481 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:16:04,525 - INFO - Retrieved myth ID: 479
+2025-08-31 00:16:04,525 - INFO - Found 1 mythemes to process
+2025-08-31 00:16:04,525 - INFO - Culture data: [('Samurai', 'Warrior-poets of feudal Japan, defined by discipline and bushido, their myths orbit loyalty and the beauty of death in battle.'), ('Ravers', 'Devotees of electronic music and neon nights, mythologizing the dance floor as a temple and DJs as shamans.')]
+2025-08-31 00:16:04,525 - INFO - Processing mytheme 1/1: 'fool escapes' (weight: 1.00000)
+2025-08-31 00:16:04,525 - INFO - Reworking mytheme: 'fool escapes'
+2025-08-31 00:16:04,525 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:16:04,525 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:16:06,563 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:16:06,564 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:16:06,564 - INFO - Successfully parsed mytheme response
+2025-08-31 00:16:06,564 - INFO - Reworked mytheme 1: 'fool escapes'
+2025-08-31 00:16:06,564 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:16:06,564 - INFO - Starting story generation with Ollama
+2025-08-31 00:16:06,564 - INFO - Input mythemes: 1 items
+2025-08-31 00:16:06,564 - INFO - Culture data: [('Samurai', 'Warrior-poets of feudal Japan, defined by discipline and bushido, their myths orbit loyalty and the beauty of death in battle.'), ('Ravers', 'Devotees of electronic music and neon nights, mythologizing the dance floor as a temple and DJs as shamans.')]
+2025-08-31 00:16:06,564 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:16:06,564 - INFO - Sending request to Ollama...
+2025-08-31 00:16:26,539 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:16:26,539 - INFO - Received response from Ollama
+2025-08-31 00:16:26,539 - INFO - Successfully parsed story response
+2025-08-31 00:16:26,539 - INFO - Story generation completed. Length: 836 characters
+2025-08-31 00:16:26,539 - INFO - Posting forged story to database
+2025-08-31 00:16:26,553 - INFO - Forged story posted to database
+2025-08-31 00:16:36,553 - INFO - Starting story forging process
+2025-08-31 00:16:36,553 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:16:36,596 - INFO - Retrieved myth ID: 42
+2025-08-31 00:16:36,596 - INFO - Found 1 mythemes to process
+2025-08-31 00:16:36,597 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:16:36,597 - INFO - Processing mytheme 1/1: 'fate vs. free will' (weight: 1.00000)
+2025-08-31 00:16:36,597 - INFO - Reworking mytheme: 'fate vs. free will'
+2025-08-31 00:16:36,597 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:16:36,597 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:16:39,377 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:16:39,377 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:16:39,377 - INFO - Successfully parsed mytheme response
+2025-08-31 00:16:39,378 - INFO - Reworked mytheme 1: 'fate vs. free will, 0.34154'
+2025-08-31 00:16:39,378 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:16:39,378 - INFO - Starting story generation with Ollama
+2025-08-31 00:16:39,378 - INFO - Input mythemes: 1 items
+2025-08-31 00:16:39,378 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Witches', 'Women who channel hidden forces, feared and revered in myths of healing, curses, and moonlit power.')]
+2025-08-31 00:16:39,378 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:16:39,378 - INFO - Sending request to Ollama...
+2025-08-31 00:17:25,157 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:17:25,157 - INFO - Received response from Ollama
+2025-08-31 00:17:25,157 - INFO - Successfully parsed story response
+2025-08-31 00:17:25,158 - INFO - Story generation completed. Length: 2073 characters
+2025-08-31 00:17:25,158 - INFO - Posting forged story to database
+2025-08-31 00:17:25,172 - INFO - Forged story posted to database
+2025-08-31 00:17:35,172 - INFO - Starting story forging process
+2025-08-31 00:17:35,172 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:17:35,213 - INFO - Retrieved myth ID: 456
+2025-08-31 00:17:35,214 - INFO - Found 1 mythemes to process
+2025-08-31 00:17:35,214 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.')]
+2025-08-31 00:17:35,214 - INFO - Processing mytheme 1/1: 'divine intervention' (weight: 1.00000)
+2025-08-31 00:17:35,214 - INFO - Reworking mytheme: 'divine intervention'
+2025-08-31 00:17:35,214 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:17:35,214 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:17:37,862 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:17:37,862 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:17:37,863 - INFO - Successfully parsed mytheme response
+2025-08-31 00:17:37,863 - INFO - Reworked mytheme 1: 'divine intervention'
+2025-08-31 00:17:37,863 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:17:37,863 - INFO - Starting story generation with Ollama
+2025-08-31 00:17:37,863 - INFO - Input mythemes: 1 items
+2025-08-31 00:17:37,863 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Monks', 'Figures of renunciation and spiritual focus, whose myths lie in meditation, hidden wisdom, and endurance of solitude.')]
+2025-08-31 00:17:37,863 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:17:37,863 - INFO - Sending request to Ollama...
+2025-08-31 00:17:57,853 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:17:57,853 - INFO - Received response from Ollama
+2025-08-31 00:17:57,853 - INFO - Successfully parsed story response
+2025-08-31 00:17:57,853 - INFO - Story generation completed. Length: 822 characters
+2025-08-31 00:17:57,853 - INFO - Posting forged story to database
+2025-08-31 00:17:57,867 - INFO - Forged story posted to database
+2025-08-31 00:18:07,867 - INFO - Starting story forging process
+2025-08-31 00:18:07,868 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:18:07,923 - INFO - Retrieved myth ID: 311
+2025-08-31 00:18:07,923 - INFO - Found 1 mythemes to process
+2025-08-31 00:18:07,923 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:18:07,923 - INFO - Processing mytheme 1/1: 'hidden identity' (weight: 1.00000)
+2025-08-31 00:18:07,923 - INFO - Reworking mytheme: 'hidden identity'
+2025-08-31 00:18:07,923 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:18:07,923 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:18:12,757 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:18:12,757 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:18:12,757 - INFO - Successfully parsed mytheme response
+2025-08-31 00:18:12,757 - INFO - Reworked mytheme 1: 'hidden identity (reworked to reflect the new meaning of identity concealment, rather than specifically being hidden or unknown identities themselves.)'
+2025-08-31 00:18:12,757 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:18:12,757 - INFO - Starting story generation with Ollama
+2025-08-31 00:18:12,757 - INFO - Input mythemes: 1 items
+2025-08-31 00:18:12,757 - INFO - Culture data: [('Skaters', 'Street philosophers of asphalt and concrete, they mythologize tricks, wipeouts, and legendary spots as sacred rites.'), ('Cowboys', 'Drifters of the frontier, mythologized as rugged individuals, taming wild lands and living by their own code.')]
+2025-08-31 00:18:12,758 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:18:12,758 - INFO - Sending request to Ollama...
+2025-08-31 00:18:26,409 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:18:26,410 - INFO - Received response from Ollama
+2025-08-31 00:18:26,410 - INFO - Successfully parsed story response
+2025-08-31 00:18:26,410 - INFO - Story generation completed. Length: 548 characters
+2025-08-31 00:18:26,410 - INFO - Posting forged story to database
+2025-08-31 00:18:26,425 - INFO - Forged story posted to database
+2025-08-31 00:18:36,425 - INFO - Starting story forging process
+2025-08-31 00:18:36,425 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:18:36,478 - INFO - Retrieved myth ID: 11767
+2025-08-31 00:18:36,478 - INFO - Found 1 mythemes to process
+2025-08-31 00:18:36,478 - INFO - Culture data: [('Startup Bros', 'Driven by hustle culture and venture capital dreams, they worship disruption, pitch decks, and the myth of the unicorn company.'), ('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.')]
+2025-08-31 00:18:36,478 - INFO - Processing mytheme 1/1: 'fate vs. free will' (weight: 1.00000)
+2025-08-31 00:18:36,478 - INFO - Reworking mytheme: 'fate vs. free will'
+2025-08-31 00:18:36,478 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:18:36,479 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:18:38,678 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:18:38,679 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:18:38,679 - INFO - Successfully parsed mytheme response
+2025-08-31 00:18:38,679 - INFO - Reworked mytheme 1: 'fate vs. free will'
+2025-08-31 00:18:38,679 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:18:38,679 - INFO - Starting story generation with Ollama
+2025-08-31 00:18:38,679 - INFO - Input mythemes: 1 items
+2025-08-31 00:18:38,679 - INFO - Culture data: [('Startup Bros', 'Driven by hustle culture and venture capital dreams, they worship disruption, pitch decks, and the myth of the unicorn company.'), ('Wizards', 'Keepers of secret tomes and hidden energies, they embody the myth of ultimate knowledge and dangerous power.')]
+2025-08-31 00:18:38,679 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:18:38,679 - INFO - Sending request to Ollama...
+2025-08-31 00:18:52,602 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:18:52,602 - INFO - Received response from Ollama
+2025-08-31 00:18:52,602 - INFO - Successfully parsed story response
+2025-08-31 00:18:52,602 - INFO - Story generation completed. Length: 605 characters
+2025-08-31 00:18:52,602 - INFO - Posting forged story to database
+2025-08-31 00:18:52,616 - INFO - Forged story posted to database
+2025-08-31 00:19:02,617 - INFO - Starting story forging process
+2025-08-31 00:19:02,617 - INFO - Fetching random myth with 5 closest mythemes
+2025-08-31 00:19:02,659 - INFO - Retrieved myth ID: 20
+2025-08-31 00:19:02,659 - INFO - Found 1 mythemes to process
+2025-08-31 00:19:02,659 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:19:02,659 - INFO - Processing mytheme 1/1: 'transformation' (weight: 1.00000)
+2025-08-31 00:19:02,659 - INFO - Reworking mytheme: 'transformation'
+2025-08-31 00:19:02,659 - INFO - Found 5 closest mytheme samples
+2025-08-31 00:19:02,660 - INFO - Sending mytheme rework request to Ollama...
+2025-08-31 00:19:04,818 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-08-31 00:19:04,818 - INFO - Received mytheme rework response from Ollama
+2025-08-31 00:19:04,818 - INFO - Successfully parsed mytheme response
+2025-08-31 00:19:04,818 - INFO - Reworked mytheme 1: 'transformation'
+2025-08-31 00:19:04,818 - INFO - All mythemes processed. Generating final story...
+2025-08-31 00:19:04,818 - INFO - Starting story generation with Ollama
+2025-08-31 00:19:04,818 - INFO - Input mythemes: 1 items
+2025-08-31 00:19:04,818 - INFO - Culture data: [('Art Students', 'Living in studios and cafés, they build myths around originality, suffering for art, and the hope of leaving a legacy in galleries.'), ('Drag Queens', 'Mythmakers of gender and performance, turning glamour, parody, and resilience into living theater.')]
+2025-08-31 00:19:04,818 - INFO - Using model: huggingface.co/DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF:latest
+2025-08-31 00:19:04,818 - INFO - Sending request to Ollama...
